@@ -2,7 +2,7 @@
 
 ![banner](docs/img/banner.png)
 
-[Jubbsticks' Additions](https://gamebanana.com/mods/579817), through dragonloverlord's [3.0.3 port](https://github.com/dragonloverlord/Unnofficial-Jubbsticks-Additions-Port), running on Peanuts Native on Android. On its own the port crashes on Peanuts, because its new pocket icons need more memory. The [patcher page](https://catmona.github.io/acnh-jubbsticks-peanuts/) packages your own download for Peanuts right in your browser, adds the memory fix, and can make [QoL Enhancements](https://github.com/catmona/acnh-qol-peanuts) at the same time.
+[Jubbsticks' Additions](https://gamebanana.com/mods/579817), through dragonloverlord's [3.0.3 port](https://github.com/dragonloverlord/Unnofficial-Jubbsticks-Additions-Port), running on Peanuts Native on Android. On its own the port crashes on Peanuts (0.1.10 too), because its new pocket icons need more memory. The [patcher page](https://catmona.github.io/acnh-jubbsticks-peanuts/) packages your own download for Peanuts right in your browser, adds the memory fix, and can make [QoL Enhancements](https://github.com/catmona/acnh-qol-peanuts) at the same time.
 
 > [!NOTE]
 > **How this was made:** Claude (Anthropic's AI, through Claude Code) found why the port crashes, and wrote the patcher page, the build tools and the docs. I decided what to build and tested every build on my AYN Thor, but I haven't reviewed the code line by line, so assume any part of it may be AI-written.

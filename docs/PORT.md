@@ -247,6 +247,7 @@ Fixing that needs a merged flow.
 
 ## Checks that were run
 
+- On an AYN Thor with Peanuts 0.1.10 (Dec 2, 2026), cap "Game owned", the V0.0.9 release as it ships and no other mod: it crashes while loading, before the island, at the same place as on 0.1.8 (`CRASH sig=11 addr=0 pc=sdk+0x582b2c lr=main+0x151ba24`). With only the memory fix added, the same start reached the title screen and ran on for about two minutes with no crash. The island wasn't reached in that run. It does load with QoL, ACNH Combined and the fix (see the README). 60 fps wasn't tried with this mod alone.
 - `node test/run.mjs` on the V0.0.5 release (Nov 26, 2026): 1,336 files, 54.4 MB. The size table rebuilt over it raises 54 entries, adds 5 and removes 677 geometry entries; every sized file fits (84 sized, 1,231 geometry models left to the game, 0 fails).
 - The same on the port's `main` at `c711fe5`, with PR #1, zipped from git: 1,336 files, 50.8 MB, the same table counts and 0 fails. Neither run was in game.
 - `node test/run.mjs` on the V0.0.6 release (Nov 26, 2026), which has PR #1: 1,336 files, 50.8 MB, the same table counts and 0 fails. In headless Chrome both pages, served locally, made the same four zips from it with QoL. Not tried in game.
