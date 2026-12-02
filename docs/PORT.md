@@ -8,7 +8,7 @@
 
 # How the Peanuts build is made
 
-Notes on what the patcher does with the port's download and why. Everything here is for ACNH 3.0.3 under Peanuts Native 0.1.8.
+Notes on what the patcher does with the port's download and why. Everything here is for ACNH 3.0.3. The crashes and tests below are from Peanuts Native 0.1.8 unless a line names another version.
 
 ## What the page makes
 
