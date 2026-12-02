@@ -42,7 +42,7 @@ V0.0.2's `EventFlow/Info/EventFlowInfoProduct.byml` is a 2.x-era file that also 
 
 ### Peanuts mod order and size tables
 
-Peanuts lays mods over the game in list order, and the **first** mod that has a file wins. There is no reorder: deleting and reinstalling a mod puts it last. The `ResourceSizeTable.srsizetable` is a file like any other, so only the first mod's table is used, and the game refuses any file bigger than its entry there. That is why the pages build the size table as its own small mod, installed first: [acnh-rstb-fixer](https://github.com/catmona/acnh-rstb-fixer) (the `docs/rstb` submodule) rebuilds it over every mod the player picks.
+Peanuts lays mods over the game in list order, and the **first** mod that has a file wins. Since Peanuts 0.1.10 you can reorder them (Mods tab > **Change order** under the last mod). Before that, deleting and reinstalling a mod put it last and there was no other way. The `ResourceSizeTable.srsizetable` is a file like any other, so only the first mod's table is used, and the game refuses any file bigger than its entry there. That is why the pages build the size table as its own small mod, installed first: [acnh-rstb-fixer](https://github.com/catmona/acnh-rstb-fixer) (the `docs/rstb` submodule) rebuilds it over every mod the player picks.
 
 ### ACNH Combined 3.0.3
 

@@ -41,9 +41,9 @@ Using other mods too, like ACNH Combined? Add their zips in the page's "Using ot
 
 ## Troubleshooting
 
-I run it on my AYN Thor with Peanuts Native 0.1.8, together with QoL and ACNH Combined.
+I run it on my AYN Thor with Peanuts Native 0.1.10, together with QoL and ACNH Combined, at the 60 fps cap or at Game owned.
 
-With QoL too, set **Graphics > Frame rate cap** to **Game owned** until Peanuts merges a one-line fix ([QoL's README](https://github.com/catmona/acnh-qol-peanuts#troubleshooting) has the details). With that fix, all four zips play at 60 fps. I haven't tried this mod at 60 fps without QoL.
+On Peanuts 0.1.8 and 0.1.9 with QoL too, set **Graphics > Frame rate cap** to **Game owned** ([QoL's README](https://github.com/catmona/acnh-qol-peanuts#troubleshooting) has the details).
 
 If the page says your file isn't the port's download, pick the Atmosphere `.7z` from the port's Releases, not the Emulator one, and don't extract it.
 
