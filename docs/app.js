@@ -271,13 +271,13 @@ async function build(modBytes) {
 
 // The memory fix: its own small mod, one IPS for ACNH 3.0.3's main (build ff1d1c05...). It makes the game's fixed
 // draw-array heap bigger and grows its parent heap by the same amount, out of memory the game leaves unused. Same bytes
-// as the standalone download in the QoL repo (tools/make_memfix.py there).
+// as the standalone download in catmona/acnh-mods (memory-fix).
 const MEMFIX = { name: 'acnh-memory-fix-peanuts.zip', set: 'acnh-memory-fix', build_id: 'ff1d1c05670db6021c85b624a710b963',
                  ips: 'SVBTMzIBVjygAAQAgKBSBATXeAAEAABwJkVFT0Y=' };
 const memFixZip = () => writeZip([[`atmosphere/exefs_patches/${MEMFIX.set}/${MEMFIX.build_id}.ips`, unb64(MEMFIX.ips)]]);
 
 
-// Cheap check used when a file is picked: is this the port's download? (patch is unused; the page still passes the one it fetched.)
+// Cheap check used when a file is picked: is this the port's download?
 // A .7z is taken on trust (unpacking it takes seconds; build() checks again). A zip is checked by its ItemParam.
 async function check(modBytes) {
   const m = modBytes;
@@ -289,8 +289,8 @@ async function check(modBytes) {
   return "Jubbsticks' Additions port";
 }
 
-// What the page calls: one zip out. The patch and o arguments are ignored.
-async function make(modBytes, patch, o = {}) {
+// What the page calls: one zip out.
+async function make(modBytes) {
   const r = await build(modBytes);
   return { zip: r.zip, note: `${r.romfs} files` };
 }

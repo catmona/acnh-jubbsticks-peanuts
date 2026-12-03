@@ -2,7 +2,7 @@
 
 ![banner](docs/img/banner.png)
 
-[Jubbsticks' Additions](https://gamebanana.com/mods/579817), through dragonloverlord's [3.0.3 port](https://github.com/dragonloverlord/Unnofficial-Jubbsticks-Additions-Port), running on Peanuts Native on Android. On its own the port crashes on Peanuts (0.1.10 too), because its new pocket icons need more memory. The [patcher page](https://catmona.github.io/acnh-jubbsticks-peanuts/) packages your own download for Peanuts right in your browser, adds the memory fix, and can make [QoL Enhancements](https://github.com/catmona/acnh-qol-peanuts) at the same time.
+[Jubbsticks' Additions](https://gamebanana.com/mods/579817), through dragonloverlord's [3.0.3 port](https://github.com/dragonloverlord/Unnofficial-Jubbsticks-Additions-Port), running on Peanuts Native on Android. On its own the port crashes on Peanuts, because its new pocket icons need more memory. The [patcher page](https://catmona.github.io/acnh-jubbsticks-peanuts/) packages your own download for Peanuts right in your browser and adds the memory fix and a size table.
 
 > [!NOTE]
 > **How this was made:** Claude (Anthropic's AI, through Claude Code) found why the port crashes, and wrote the patcher page, the build tools and the docs. I decided what to build and tested every build on my AYN Thor, but I haven't reviewed the code line by line, so assume any part of it may be AI-written.
@@ -26,26 +26,22 @@ English only for now, and the original's two bananas per tree is left out (it ne
 ## Install
 
 1. Get the latest Atmosphere `.7z` from the [port's Releases](https://github.com/dragonloverlord/Unnofficial-Jubbsticks-Additions-Port/releases) (read the rules in its README first). Don't extract it.
-   Want QoL Enhancements too? Also get **Main download (Modded Switch)** from its [GameBanana page](https://gamebanana.com/mods/727637).
-2. Open the [patcher page](https://catmona.github.io/acnh-jubbsticks-peanuts/), pick your download(s) and hit **Make my Peanuts zips**.
+2. Open the [patcher page](https://catmona.github.io/acnh-jubbsticks-peanuts/), pick your download and hit **Make my Peanuts zips**. You get three zips: the size table, the mod and the memory fix.
 3. Back up your save. In Peanuts, long-press ACNH, then go to **Mods & Cheats > Add > A file** and add each zip in the order the page lists them.
 4. Peanuts rebuilds the game with the mods. That took about 5 minutes for me. Then hit Play.
 
-One of the zips is a small memory fix. The new icons need it, so the page always makes it along with this mod.
+### With other mods
 
-Using other mods too, like ACNH Combined? Add their zips in the page's "Using other mods too?" box, and install them after these.
+Add their downloads in the page's other-mods box, so the size table covers them, and install them after these zips. If they're already installed, tap **Change order** under the last mod and move these zips above them. Make the zips again whenever you change your mods.
 
-![Jubbsticks' Additions, QoL, ACNH Combined and the memory fix in Peanuts' mod list](docs/img/peanuts-mods.jpg)
-
-<sub>My setup. QoL and ACNH Combined are optional.</sub>
+[QoL Enhancements](https://gamebanana.com/mods/727637) works on Peanuts as it is: get **Main download (Modded Switch)** and install that zip like any other mod.
 
 ## Troubleshooting
 
-I run it on my AYN Thor with Peanuts Native 0.1.10, together with QoL and ACNH Combined, at the 60 fps cap or at Game owned.
+I run it on my AYN Thor with Peanuts Native 0.1.10, together with QoL Enhancements and ACNH Combined, at the 60 fps cap or at Game owned.
 
-On Peanuts 0.1.8 and 0.1.9 with QoL too, set **Graphics > Frame rate cap** to **Game owned** ([QoL's README](https://github.com/catmona/acnh-qol-peanuts#troubleshooting) has the details).
-
-If the page says your file isn't the port's download, pick the Atmosphere `.7z` from the port's Releases, not the Emulator one, and don't extract it.
+- **The game crashes while loading:** check that the memory fix is installed and turned on, and that the size table is first in the list.
+- **The page says your file isn't the port's download:** pick the Atmosphere `.7z` from the port's Releases, not the Emulator one, and don't extract it.
 
 ## How it works
 
@@ -63,4 +59,4 @@ Fan-made, not affiliated with Nintendo, Jubbsticks or dragonloverlord.
 
 ## License
 
-The page and tools are GPL-2.0, same as [QoL for Peanuts](https://github.com/catmona/acnh-qol-peanuts). Jubbsticks' and the port's files aren't part of this repo, and the bundled fzstd keeps its MIT license.
+The page and tools are GPL-2.0. Jubbsticks' and the port's files aren't part of this repo, and the bundled fzstd keeps its MIT license.

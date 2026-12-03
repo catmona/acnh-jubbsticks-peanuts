@@ -14,11 +14,11 @@ Notes on what the patcher does with the port's download and why. Everything here
 
 | Zip, in install order | What is in it |
 | --- | --- |
-| Size table | `System/Resource/ResourceSizeTable.srsizetable`, built by [acnh-rstb-fixer](https://github.com/catmona/acnh-rstb-fixer) (`docs/rstb`) over every mod the player picks, the port included. It starts from vanilla 3.0.3's table when QoL is picked, and otherwise from the mods' own tables |
+| Size table | `System/Resource/ResourceSizeTable.srsizetable`, built by [acnh-rstb-fixer](https://github.com/catmona/acnh-rstb-fixer) (`docs/rstb`) over every mod the player picks, the port included. It starts from the mods' own tables |
 | The port | every file under the download's `romfs/`, byte for byte, its own size table included, moved under `atmosphere/contents/01006F8002326000/romfs/` |
 | Memory fix, always made with this mod | one exefs patch that gives the draw-array heap more room, so the port's `Model/UnitIcon*` models don't crash the game (see below) |
 
-The page accepts any release's Atmosphere `.7z`, or a zip of the same files, that has `romfs/Bcsv/ItemParam.bcsv`. With QoL picked too, its zip is made in the same run and goes before the port's. If the size table can't be built, the page says so and still makes the other zips.
+The page accepts any release's Atmosphere `.7z`, or a zip of the same files, that has `romfs/Bcsv/ItemParam.bcsv`. If the size table can't be built, the page says so and still makes the other zips.
 
 ## What earlier builds left out, and why
 
@@ -42,7 +42,7 @@ V0.0.2's `EventFlow/Info/EventFlowInfoProduct.byml` is a 2.x-era file that also 
 
 ### Peanuts mod order and size tables
 
-Peanuts lays mods over the game in list order, and the **first** mod that has a file wins. Since Peanuts 0.1.10 you can reorder them (Mods tab > **Change order** under the last mod). Before that, deleting and reinstalling a mod put it last and there was no other way. The `ResourceSizeTable.srsizetable` is a file like any other, so only the first mod's table is used, and the game refuses any file bigger than its entry there. That is why the pages build the size table as its own small mod, installed first: [acnh-rstb-fixer](https://github.com/catmona/acnh-rstb-fixer) (the `docs/rstb` submodule) rebuilds it over every mod the player picks.
+Peanuts lays mods over the game in list order, and the **first** mod that has a file wins. You can reorder them (Mods tab > **Change order** under the last mod). The `ResourceSizeTable.srsizetable` is a file like any other, so only the first mod's table is used, and the game refuses any file bigger than its entry there. That is why the page builds the size table as its own small mod, installed first: [acnh-rstb-fixer](https://github.com/catmona/acnh-rstb-fixer) (the `docs/rstb` submodule) rebuilds it over every mod the player picks.
 
 ### ACNH Combined 3.0.3
 
@@ -194,7 +194,7 @@ This table shows which size table has an entry for each port file:
 - Vanilla's table has no entries for Param or Stage byml at all, so those 19 are normal.
 - The 529 new models with no entry load in the full build (see the checks below), so the game's fallback copes with them.
 - The 7 Roost textures are the only loose texture files in the port, and the main suspect for the Roost crash.
-- The port's own table lacks 23 entries that 3.0.3's has, among them `PltFlwPansy`, `PltFlwRose`, `ToolAxeFirst`, `ToolNetWood` and `IdrMuseumCafe00`. It also has 31 sizes smaller than 3.0.3's. That matters where this table is used as it is. The page's own table starts from 3.0.3's when QoL is picked.
+- The port's own table lacks 23 entries that 3.0.3's has, among them `PltFlwPansy`, `PltFlwRose`, `ToolAxeFirst`, `ToolNetWood` and `IdrMuseumCafe00`. It also has 31 sizes smaller than 3.0.3's. That matters where this table is used as it is. The page's table starts from it too, then raises every file the mods ship to fit.
 
 ### The port's README and FileInfo
 

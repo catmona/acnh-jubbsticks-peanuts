@@ -1,6 +1,4 @@
-# Deploys docs/ to GitHub Pages, with the latest release's patch file added next to the page.
-# The patch file holds vanilla game data, so it stays out of git and lives only in Releases;
-# the page loads it from its own site, so players never download it by hand.
+# Deploys docs/ to GitHub Pages.
 name: Pages
 on:
   push:
